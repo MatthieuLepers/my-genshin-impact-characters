@@ -476,5 +476,27 @@
       { "locale": "en-EN", "name": "Heart of the Furnace" },
       { "locale": "fr-FR", "name": "Cœur de la fournaise" }
     ]
+  },
+  "EpochalAdvent": {
+    "releasedAt": "2026-12-16",
+    "passiveStats": [{
+      "statType": "Atk%",
+      "statValue": 18
+    }],
+    "i18n": [
+      { "locale": "en-EN", "name": "Epochal Advent" },
+      { "locale": "fr-FR", "name": "Avènement historique" }
+    ]
+  },
+  "EmpyreanSojourn": {
+    "releasedAt": "2026-12-16",
+    "passiveStats": [{
+      "statType": "ER%",
+      "statValue": 20
+    }],
+    "i18n": [
+      { "locale": "en-EN", "name": "Empyrean Sojourn" },
+      { "locale": "fr-FR", "name": "Séjour empyréen" }
+    ]
   }
 }
