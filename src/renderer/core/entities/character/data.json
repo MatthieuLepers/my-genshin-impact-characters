@@ -4011,5 +4011,67 @@
         "bonusValue": 38.4
       }
     ]
+  },
+  "Danica": {
+    "releasedAt": "2026-12-16",
+    "element": "electro",
+    "weaponType":"claymore",
+    "aptitudes": [
+      {
+        "type": "NormalAttack",
+        "materialId": "TwistedWitheredBranch"
+      },
+      {
+        "type": "ElementalSkill",
+        "constellationIncrease": 5,
+        "materialId": "TwistedWitheredBranch"
+      },
+      {
+        "type": "ElementalBurst",
+        "constellationIncrease": 3,
+        "materialId": "TwistedWitheredBranch"
+      }
+    ],
+    "stats": [
+      {
+        "level": 90,
+        "hp": 13042,
+        "atk": 337.24,
+        "def": 776.24,
+        "bonusType": "Atk%",
+        "bonusValue": 28.8
+      }
+    ]
+  },
+  "Anastasya": {
+    "releasedAt": "2026-12-16",
+    "element": "cryo",
+    "weaponType": "bow",
+    "aptitudes": [
+      {
+        "type": "NormalAttack",
+        "materialId": "EffulgentIllusionsCrown"
+      },
+      {
+        "type": "ElementalSkill",
+        "constellationIncrease": 5,
+        "materialId": "EffulgentIllusionsCrown"
+      },
+      {
+        "type": "ElementalBurst",
+        "constellationIncrease": 3,
+        "materialId": "EffulgentIllusionsCrown"
+      }
+    ],
+    "stats": [
+      {
+        "level": 90,
+        "hp": 12736,
+        "atk": 356.38,
+        "def": 778.55,
+        "bonusType": "CritDmg%",
+        "bonusValue": 38.4
+      }
+    ]
   }
 }

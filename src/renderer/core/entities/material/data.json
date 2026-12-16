@@ -341,5 +341,29 @@
       { "locale": "en-EN", "name": "Profaned Sprout" },
       { "locale": "fr-FR", "name": "Pousse profane" }
     ]
+  },
+  "EffulgentIllusionsCrown": {
+    "bossId": "MatrixOfEternallyTranscendentAlgorithms",
+    "releasedAt": "2026-12-16",
+    "i18n": [
+      { "locale": "en-EN", "name": "Effulgent Illusion's Crown" },
+      { "locale": "fr-FR", "name": "Couronne de l'illusion éclatante" }
+    ]
+  },
+  "EffulgentIllusionsArmor": {
+    "bossId": "MatrixOfEternallyTranscendentAlgorithms",
+    "releasedAt": "2026-12-16",
+    "i18n": [
+      { "locale": "en-EN", "name": "Effulgent Illusion's Armor" },
+      { "locale": "fr-FR", "name": "Armure de l'illusion éclatante" }
+    ]
+  },
+  "EffulgentIllusionsEssence": {
+    "bossId": "MatrixOfEternallyTranscendentAlgorithms",
+    "releasedAt": "2026-12-16",
+    "i18n": [
+      { "locale": "en-EN", "name": "Effulgent Illusion's Essence" },
+      { "locale": "fr-FR", "name": "Essence de l'illusion éclatante" }
+    ]
   }
 }

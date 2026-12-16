@@ -3488,5 +3488,47 @@
       { "locale": "en-EN", "name": "Starsealed Edict" },
       { "locale": "fr-FR", "name": "Édit d'astre secret" }
     ]
+  },
+  "Silverdawn": {
+    "type": "bow",
+    "rarity": 5,
+    "atk": 47.54,
+    "statName": "CritDmg%",
+    "statValue": 9.6,
+    "material": "TheFrostEmperorsFarewell",
+    "releasedAt": "2026-12-16",
+    "tags": ["wishes", "Anastasya"],
+    "i18n": [
+      { "locale": "en-EN", "name": "Silverdawn" },
+      { "locale": "fr-FR", "name": "Aube d'argent" }
+    ]
+  },
+  "TorrentsOfSpring": {
+    "type": "claymore",
+    "rarity": 5,
+    "atk": 49.14,
+    "statName": "Atk%",
+    "statValue": 3.6,
+    "material": "TriumphOfThePaleStarArmy",
+    "releasedAt": "2026-12-16",
+    "tags": ["wishes", "Danica"],
+    "i18n": [
+      { "locale": "en-EN", "name": "Torrents of Spring" },
+      { "locale": "fr-FR", "name": "Torrents de printemps" }
+    ]
+  },
+  "BlazingLionfang": {
+    "type": "claymore",
+    "rarity": 4,
+    "atk": 42.4,
+    "statName": "ER%",
+    "statValue": 10,
+    "material": "BlazingSacrificialHeartsTerror",
+    "releasedAt": "2026-12-16",
+    "tags": ["event"],
+    "i18n": [
+      { "locale": "en-EN", "name": "Blazing Lionfang" },
+      { "locale": "fr-FR", "name": "Croc-de-lion flamboyant" }
+    ]
   }
 }

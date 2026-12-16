@@ -96,5 +96,12 @@
       { "locale": "en-EN", "name": "Dottore (Sumeru)" },
       { "locale": "fr-FR", "name": "Dottore (Sumeru)" }
     ]
+  },
+  "MatrixOfEternallyTranscendentAlgorithms": {
+    "releasedAt": "2026-12-16",
+    "i18n": [
+      { "locale": "en-EN", "name": "Matrix of Eternally Transcendent Algorithms" },
+      { "locale": "fr-FR", "name": "Matrice Éternelle Transcendante Algorithmique" }
+    ]
   }
 }
